@@ -1,4 +1,4 @@
-description: Organisation.
+description: Organisation
 type: object
 properties:
   id:
@@ -10,7 +10,7 @@ properties:
     type: string
     example: NI_12345
   name:
-    description: Offizieller Name einer Organisation.
+    description: Offizieller Name einer Organisation
     type: string
     example: Heinrich-Heine-Gymnasium
   anschrift:
