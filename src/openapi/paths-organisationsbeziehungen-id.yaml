@@ -52,6 +52,11 @@ get:
         Method not allowed
 
         Siehe [Fehlerbehandlung](../../../schnittstellendefinition/http-statuscodes)
+    '500':
+      description: |
+        Internal Server Error
+
+        Siehe [Fehlerbehandlung](../../../schnittstellendefinition/http-statuscodes)
 delete:
   tags:
     - Organisationsbeziehungen
@@ -66,6 +71,9 @@ delete:
 
     Diese Funktion ist häufig nur als interne API für den Betreiber eines Schulconnex-Servers 
     zur Durchführung administrativer Funktionen verfügbar.
+
+    Voraussichtlich wird diese Schnittstelle nur wenigen Quellsystemen oder Administrationswerkzeugen
+    eines Schulconnex-Servers bereitgestellt. Eine weitreichende Freigabe ist nicht vorgesehen.
 
     Es ist erforderlich, dass für eine Löschanfrage einer Organisationsbeziehung das Attribut `revision`
     der zugrunde liegenden Organisationsbeziehung mitgeschickt wird. Der Schulconnex-Server überprüft
@@ -124,5 +132,10 @@ delete:
     '409':
       description: |
         Conflict
+
+        Siehe [Fehlerbehandlung](../../../schnittstellendefinition/http-statuscodes)
+    '500':
+      description: |
+        Internal Server Error
 
         Siehe [Fehlerbehandlung](../../../schnittstellendefinition/http-statuscodes)

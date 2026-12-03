@@ -23,6 +23,9 @@ post:
     Diese Funktion ist häufig nur als interne API für den Betreiber eines Schulconnex-Servers 
     zur Durchführung administrativer Funktionen verfügbar.
 
+    Voraussichtlich wird diese Schnittstelle nur wenigen Quellsystemen oder Administrationswerkzeugen
+    eines Schulconnex-Servers bereitgestellt. Eine weitreichende Freigabe ist nicht vorgesehen.
+
     Bestehen zwischen zwei Organisationen mehrere Organisationsbeziehungen, so ist
     für jede Einzelbeziehung ein eigenes Organisationsbeziehungsobjekt zu erstellen.
 
@@ -101,6 +104,11 @@ post:
     '409':
       description: |
         Conflict
+
+        Siehe [Fehlerbehandlung](../../../schnittstellendefinition/http-statuscodes-qs)
+    '500':
+      description: |
+        Internal Server Error
 
         Siehe [Fehlerbehandlung](../../../schnittstellendefinition/http-statuscodes-qs)
 get:
