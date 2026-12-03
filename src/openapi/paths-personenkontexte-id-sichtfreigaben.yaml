@@ -110,8 +110,8 @@ get:
    
    Filter | Typ | Beschreibung
     --- | --- | ---
-    `erteilt`   | String (Boolean) | listet alle Sichtfreigaben auf, welche von der Organisation, zu welcher der Personenkontext gehört, für andere Organisationen erteilt wurden. Der Defaultwert ist `ja`.
-    `erhalten` | String (Boolean) | listet alle Sichtfreigaben auf, welche die eigene Organisation von einer anderen Organisation erhalten hat. Der Defaultwert ist `ja`.
+    `erteilt`   | String (Boolean) | listet alle Sichtfreigaben auf, welche von der Organisation, zu welcher der Personenkontext gehört, für andere Organisationen erteilt wurden. Der Defaultwert ist `Ja`.
+    `erhalten` | String (Boolean) | listet alle Sichtfreigaben auf, welche die eigene Organisation von einer anderen Organisation erhalten hat. Der Defaultwert ist `Ja`.
     
    Ein READ zum Abfragen der Sichtfreigaben per `personenkontext.id` muss mit HTTP-GET auf die API `/personenkontexte/{personenkontext.id}/sichtfreigaben` erfolgen.
 

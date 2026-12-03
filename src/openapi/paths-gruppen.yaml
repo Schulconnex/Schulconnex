@@ -17,6 +17,9 @@ post:
     Die Gruppen-ID, die Mandanten-ID, die Organisations-ID und die Revisionsnummer werden vom
     Schulconnex-Service vergeben und hinzugefügt.
 
+    Für das Erstellen von Datensätzen im Sicherheitskontext des Systems siehe Praxisleitfaden
+    „[Synchronisation im Systemkontext](../../../praxisleitfaden/ablauf-synchronisation-systemkontext)“.
+
     Bei einer erfolgreichen Anforderung zum Erstellen einer Gruppe wird diese Anforderung
     mit einer Repräsentation der Gruppe in den Antwort-Nutzdaten (Response Payload) und
     dem HTTP-Statuscode 201 quittiert.
