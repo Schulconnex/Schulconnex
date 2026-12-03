@@ -14,3 +14,7 @@ Attribut | Typ | Anzahl | Bemerkung
 --- | --- | --- | ---
 orgid | String (UTF-8) | 1 | Id der Organisation, zu der die „hat_als“-Beziehung besteht.
 organisationsbeziehung | String (UTF-8) | 1..n | Beziehung aus Codeliste *Organisationsbeziehungen*.
+revision | String (UTF-8) | 0..1 | Revision der Organisationsbeziehung. Wird vom Schulconnex-Server generiert. Dieser Wert kann nicht von Quellsystemen oder Diensten gesetzt werden.
+
+Das Attribut `revision` ist übergangsweise optional, damit Schulconnex-Server, die bisher keine Revision
+für Organisationsbeziehungen ausliefern, bis zur Version 2.0 rückwärtskompatibel bleiben.
