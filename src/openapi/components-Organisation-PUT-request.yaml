@@ -1,5 +1,7 @@
 description: Organisation
 type: object
+required:
+  - revision
 properties:
   id:
     description: ID der Organisation.
@@ -17,3 +19,7 @@ properties:
     $ref: './components-Anschrift.yaml'
   typ:
     $ref: './components-code-Organisationstyp.yaml'
+  revision:
+    description: Revision der zugrunde liegenden Organisation. Dieses Feld ist ein Pflichtfeld.
+    type: string
+    example: "2"

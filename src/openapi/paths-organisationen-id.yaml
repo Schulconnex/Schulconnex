@@ -76,7 +76,7 @@ delete:
     zur Durchführung administrativer Funktionen verfügbar.
   
     Es ist erforderlich, dass für eine Löschanfrage einer Organisation das Attribut `revision`
-    der zugrunde liegenden Organisation mitgeschickt wird. Der Anmeldeservice überprüft anhand
+    der zugrunde liegenden Organisation mitgeschickt wird. Der Schulconnex-Server überprüft anhand
     des mitgeschickten Werts des Attributs `revision`, ob der Datensatz der Organisation in der
     Zwischenzeit keine Änderung erfahren hat.
 
@@ -142,6 +142,11 @@ delete:
     '409':
       description: |
         Conflict
+
+        Siehe [Fehlerbehandlung](../../../schnittstellendefinition/http-statuscodes-qs)
+    '500':
+      description: |
+        Internal Server Error
 
         Siehe [Fehlerbehandlung](../../../schnittstellendefinition/http-statuscodes-qs)
     '501':
@@ -252,6 +257,11 @@ put:
     '409':
       description: |
         Conflict
+
+        Siehe [Fehlerbehandlung](../../../schnittstellendefinition/http-statuscodes-qs)
+    '500':
+      description: |
+        Internal Server Error
 
         Siehe [Fehlerbehandlung](../../../schnittstellendefinition/http-statuscodes-qs)
     '501':
