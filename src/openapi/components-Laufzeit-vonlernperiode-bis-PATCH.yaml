@@ -2,7 +2,7 @@ type: object
 properties:
   vonlernperiode:
     nullable: true
-    $ref: './components-code-Lernperiode.yaml'
+    $ref: './components-Lernperiode-code.yaml'
   bis:
     nullable: true
     $ref: './components-Datum-bis.yaml'
