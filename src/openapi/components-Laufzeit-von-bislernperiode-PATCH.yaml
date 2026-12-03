@@ -5,4 +5,4 @@ properties:
     $ref: './components-Datum-von.yaml'
   bislernperiode:
     nullable: true
-    $ref: './components-code-Lernperiode.yaml'
+    $ref: './components-Lernperiode-code.yaml'
