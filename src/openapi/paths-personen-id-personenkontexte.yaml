@@ -130,6 +130,9 @@ post:
     eigene Organisation per ID referenziert; die Organisation und deren ID `organisation.id`
     wird vom Schulconnex-Server aus dem `access_token` übernommen.
 
+    Für das Erstellen von Datensätzen im Sicherheitskontext des Systems siehe Praxisleitfaden
+    „[Synchronisation im Systemkontext](../../../praxisleitfaden/ablauf-synchronisation-systemkontext)“.
+
     Die folgende Tabelle listet die Attribute eines Personenkontext (`personendatensatz.personenkontexte`),
     welche von einem Quellsystem oder Dienst nicht verändert werden können.
 
