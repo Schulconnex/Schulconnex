@@ -46,7 +46,7 @@ In den meisten Szenarien, bei denen im Systemkontext gearbeitet wird, ist anzune
 Grundsätzlich sind vier Szenarien zu unterscheiden.
 
 ### 1. Nutzung der regulären Schulconnex-APIs
-Hierbei werden die regulären POST-APIs zum Erstellen der jeweiligen Datensätze (Personendatensätze, Personenkontexte, Beziehungen, Gruppen, Gruppenzugehörigkeiten und Sichtfreigaben) genutzt. Organisationen und Organisationsbeziehungen können derzeit nicht über die Schulconnex-APIs erstellt werden.
+Hierbei werden die regulären POST-APIs zum Erstellen der jeweiligen Datensätze (Personendatensätze, Personenkontexte, Beziehungen, Gruppen, Gruppenzugehörigkeiten, Sichtfreigaben und Organisationen) genutzt. `POST /organisationen` ist dabei häufig nur als interne API für den Betreiber eines Schulconnex-Servers verfügbar. Organisationsbeziehungen können derzeit nicht über die Schulconnex-APIs erstellt werden.
 
 Nach jedem Erstellen eines Datensatzes ist die erzeugte ID auszulesen und ein Mapping zwischen Quell-ID und Ziel-ID zu erstellen. Bei der Erzeugung von Datensätzen, welche andere Datensätze referenzieren, ist die ID entsprechend anzupassen.
 
