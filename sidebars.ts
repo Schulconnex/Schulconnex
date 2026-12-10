@@ -399,6 +399,18 @@ const sidebars: SidebarsConfig = {
               className: 'api-method get',
             },
           ],
+        },        
+        {
+          type: 'category',
+          label: 'Gruppen',
+          items: [
+            {
+              type: 'doc',
+              id: 'generated/openapi/dienste/read-gruppen-info',
+              label: '/gruppen-info',
+              className: 'api-method get',
+            },
+          ],
         },
       ],
     },
@@ -425,9 +437,27 @@ const sidebars: SidebarsConfig = {
             },
             {
               type: 'doc',
+              id: 'generated/openapi/quellsysteme/create-organisation',
+              label: '/organisationen',
+              className: 'api-method post'
+            },
+            {
+              type: 'doc',
               id: 'generated/openapi/quellsysteme/read-organisation-id',
               label: '/organisationen/\u200B:id',
-              className: 'api-method get',
+              className: 'api-method get'
+            },
+            {
+              type: 'doc',
+              id: 'generated/openapi/quellsysteme/update-organisation-id',
+              label: '/organisationen/\u200B:id',
+              className: 'api-method put'
+            },
+            {
+              type: 'doc',
+              id: 'generated/openapi/quellsysteme/delete-organisation-id',
+              label: '/organisationen/\u200B:id',
+              className: 'api-method delete'
             },
             {
               type: 'doc',
