@@ -125,6 +125,9 @@ post:
     [`Personendatensatz`](../../../datenmodell-qs/personendatensatz) und
     [`Person`](../../../datenmodell-qs/person).
 
+    Für das Erstellen von Datensätzen im Sicherheitskontext des Systems siehe Praxisleitfaden
+    „[Synchronisation im Systemkontext](../../../praxisleitfaden/ablauf-synchronisation-systemkontext)“.
+
     Die folgende Tabelle listet die Attribute einer Person (`personendatensatz.person`),
     welche von einem Quellsystem oder Dienst nicht gesetzt werden können.
 
