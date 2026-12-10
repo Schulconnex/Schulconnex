@@ -55,7 +55,7 @@
     ]
   },
   "engines": {
-    "node": ">=18.0"
+    "node": ">=26.0"
   },
   "allowScripts": {
     "@parcel/watcher@2.5.6": true,
