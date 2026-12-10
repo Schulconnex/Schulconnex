@@ -14,11 +14,11 @@ Weitere Informationen beim [FWU](mailto:schulconnex@fwu.de?subject=Frage%20zu%20
 
 ## Installation Node.js
 
-Wir unterstützen Node.js 22.
+Wir unterstützen Node.js 26.
 
 ### Windows
 
-Download und Installation der Node.js Version 22 von der [offiziellen Node.js website](https://nodejs.org/en/).
+Download und Installation der Node.js Version 26 von der [offiziellen Node.js website](https://nodejs.org/en/).
 
 ### Unix
 
@@ -29,9 +29,9 @@ Nachdem `nvm` installiert wurde, besitzt es noch keine Standard Node.js Version.
 Daher wird nun die gewünschte Version installiert und als Standard Version gesetzt:
 
 ```bash
-nvm install 22
-nvm use 22
-nvm alias default 22
+nvm install 26
+nvm use 26
+nvm alias default 26
 ```
 
 ## Installation Abhängigkeiten
