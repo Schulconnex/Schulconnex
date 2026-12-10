@@ -9,7 +9,7 @@ Meist handelt es sich bei solchen Zeiträumen um gesetzlich vorgegebene Schuljah
 
 Bis einschließlich Version 1.8 wurden Lernperioden über die lokale Codeliste *Lernperiode* bereitgestellt,
 die für jedes neue Schuljahr erweitert werden musste. Ab Version 1.9 werden Lernperioden als eigener
-Datentyp abgebildet und können über die Schnittstelle `/lernperioden` abgerufen werden. Die Umstellung
+Datentyp beschrieben, dessen Codes nach einem festen Schema gebildet werden (siehe [Aufbau der Codes](#aufbau-der-codes)). Die Umstellung
 ist rückwärtskompatibel: `laufzeit.vonlernperiode` und `laufzeit.bislernperiode` referenzieren weiterhin
 den `code` einer Lernperiode, und die Codes der bisherigen Codeliste behalten ihre Bedeutung.
 
@@ -23,8 +23,8 @@ ende | Datum (siehe Abschnitt Datumsformat) | 1 | Datum, an dem die Lernperiode 
 
 ## Aufbau der Codes
 
-Server, die die Schnittstelle `/lernperioden` nicht anbieten, verwenden Codes nach dem Schema der bisherigen
-Codeliste. `JJJJ` steht dabei für das Kalenderjahr, in dem das Schuljahr beginnt.
+Die Codes von Lernperioden werden nach dem Schema der bisherigen Codeliste gebildet.
+`JJJJ` steht dabei für das Kalenderjahr, in dem das Schuljahr beginnt.
 
 Code | Bezeichnung | Beginn | Ende | Typ
 --- | --- | --- | --- | ---
