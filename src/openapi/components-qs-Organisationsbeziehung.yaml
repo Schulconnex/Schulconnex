@@ -8,3 +8,7 @@ properties:
     description: Beziehung aus Codeliste [Organisationsbeziehungen](../../../codelisten#organisationsbeziehungen).
     type: string
     example: SchBeh
+  revision:
+    description: Revision der Organisationsbeziehung. Wird vom Schulconnex-Server generiert.
+    type: string
+    example: "2"

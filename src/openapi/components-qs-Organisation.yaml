@@ -12,3 +12,7 @@ properties:
     example: Heine-Gym
   traegerschaft:
     $ref: './components-code-Trägerschaft.yaml'
+  revision:
+    description: Revision der Organisation. Wird vom Schulconnex-Server mit der Erstellung des Datensatzes sowie Aktualisierung generiert.
+    type: string
+    example: "2"
